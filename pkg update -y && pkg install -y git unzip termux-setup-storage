@@ -1,0 +1,15 @@
+pkg install -y git unzip
+termux-setup-storage
+sleep 8
+cd ~
+unzip -o ~/storage/downloads/IshaAI-v2.zip
+cd ~/IshaAI
+git config --global user.name "sunnyk49086-pixel"
+git config --global user.email "sunnyk49086-pixel@users.noreply.github.com"
+git init
+git add -A
+git commit -m "ISHA AI"
+git branch -M main
+git remote remove origin 2>/dev/null
+git remote add origin https://github.com/sunnyk49086-pixel/IshaAI.git
+git push -f -u origin main
